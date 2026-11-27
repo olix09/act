@@ -246,6 +246,7 @@ section[id] {
 
 .marquee-group img {
   height: 38px;
+  width: auto;
   max-width: 140px;
   object-fit: contain;
 }
@@ -315,6 +316,8 @@ section[id] {
 .partner-tile:hover { transform: translateY(-2px); }
 
 .partner-tile img {
+  width: auto;
+  height: auto;
   max-height: 52px;
   max-width: 130px;
   object-fit: contain;
